@@ -11,7 +11,7 @@
 [![Platform](https://img.shields.io/badge/macOS-15%2B-black?logo=apple)](https://www.apple.com/macos/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**[fracata00.github.io/glassdeck](https://fracata00.github.io/glassdeck/)**
+**[francescocataldo.dev/glassdeck](https://francescocataldo.dev/glassdeck/)**
 
 </div>
 
